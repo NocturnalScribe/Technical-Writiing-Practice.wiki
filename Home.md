@@ -9,8 +9,13 @@
 1. Navigate to the WGU home page ([wgu.edu](https://www.wgu.edu/)).
 2. Click on Student Login at the top bar of the page next to More. 
 3. Login using your student username and password.
-4. Navigate to the Student Support drop-down menu at the top of the page.
+4. Navigate to the Student Support drop-down menu at the top of the page. Then select Financial Services.
 
+![Financial Services Drop-Down Menu](https://github.com/NocturnalScribe/Technical-Writiing-Practice/blob/main/WGU_Financial_Services_Drop_Down_Menu.jpg)
+
+5. You will see a balance of any payments required as well as a drop-down menu to view past and future term payments.
+
+![](https://github.com/NocturnalScribe/Technical-Writiing-Practice/blob/main/WGU_MakePayment_Past%3AFutureterms.png)
 
 
 _In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
