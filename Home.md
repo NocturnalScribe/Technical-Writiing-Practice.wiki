@@ -1,6 +1,6 @@
-# Western Governor's University Financial Services; A Quickstart Guide
+# Western Governor's University: Financial Services
 
-## What is WGU's Financial Services Page? 
+## How can a student utilize Financial Services? 
 
 **Financial Services** is a page within WGU.com that allows for students to make payments, create payment plans, view their payment history, access 1098 tax forms, access loan information, and view their Satisfactory Academic Progress (SAP). 
 
@@ -9,6 +9,8 @@
 1. Navigate to the WGU home page ([wgu.edu](https://www.wgu.edu/)).
 2. Click on Student Login at the top bar of the page next to More. 
 3. Login using your student username and password.
+4. Navigate to the Student Support drop-down menu at the top of the page.
+
 
 
 _In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
