@@ -55,6 +55,8 @@
 ## Task 4: Viewing the SAP report (Satisfactory Academic Progress) 
 1. Navigate to the the Financial Services starting page. 
 2. One the right side of the screen you will see a chart displaying data for the satisfactory academic progress (SAP) report.
+
+
 ![SAP Chart](https://github.com/NocturnalScribe/Technical-Writiing-Practice/blob/main/SAP_Charts.jpg)
 
 3. Current term displays how many credits have been completed within the term.
