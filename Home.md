@@ -17,6 +17,9 @@
 
 ![](https://github.com/NocturnalScribe/Technical-Writiing-Practice/blob/main/WGU_MakePayment_Past%3AFutureterms.png)
 
+6. Selecting either Make a Payment or Payment plans will take you to NelNet- a secure student loan service used by WGU to safely manage financial payments students make. 
+
+
 
 _In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
 ### Detailed Overview
